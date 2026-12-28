@@ -25,7 +25,7 @@ WildGuard AI is a computer vision-based system designed to detect leopard intrus
 
 ## System Architecture
 
-![WildGuard AI Architecture](wildguard-architecture.jpeg)
+![WildGuard AI Architecture](wildguard-architecture.png)
 
 ## How the System Works
 
